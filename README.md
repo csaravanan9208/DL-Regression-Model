@@ -125,7 +125,7 @@ Include screenshot of the generated data
 
 <img width="762" height="545" alt="image" src="https://github.com/user-attachments/assets/383efc99-6101-445a-b381-368e5905472a" />
 
-## OUTPUT :
+## Output :
 
 <img width="732" height="567" alt="image" src="https://github.com/user-attachments/assets/01702e4e-7893-4932-9d00-eb009b3e4ac6" />
 <img width="776" height="545" alt="image" src="https://github.com/user-attachments/assets/f04e1737-ddd1-4e6b-b88a-44356e22d11a" />
@@ -135,5 +135,5 @@ Include screenshot of the generated data
 
 <img width="403" height="60" alt="image" src="https://github.com/user-attachments/assets/d1648e9f-3b55-4ebc-bf97-999f409cd575" />
 
-## RESULT :
+## Result :
 Thus,A neural network regression model was successfully developed and trained using PyTorch.
